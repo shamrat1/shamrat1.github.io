@@ -2,108 +2,55 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  
-  <!-- Primary SEO Tags will be dynamically augmented, establishing fallbacks here -->
-  <title>Yasin Siraj Shamrat | Software Engineer</title>
-  <meta name="description" content="Personal portfolio of Yasin Siraj Shamrat, a Software Engineer specializing in mobile and web development.">
-  <meta name="keywords" content="Yasin Siraj Shamrat, Software Engineer, Flutter, Laravel, DevOps">
-  
-  <!-- Preconnect Google Fonts -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yasin Siraj Shamrat | Senior Software Engineer</title>
+  <meta name="description" content="Yasin Siraj Shamrat is a senior software engineer in Chattogram, Bangladesh. He builds business apps with Flutter, Vue.js, Django and Laravel, and runs their releases on AWS.">
+  <meta property="og:title" content="Yasin Siraj Shamrat | Senior Software Engineer">
+  <meta property="og:description" content="Business apps in Flutter, Vue.js, Django and Laravel, and the AWS releases behind them.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shamrat1.github.io/">
+  <meta property="og:image" content="https://shamrat1.github.io/Shamrat.jpg">
+  <script>
+    try { if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('theme-light'); } catch (e) {}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <!-- Application Stylesheets -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Sticky Header Navigation -->
   <header class="header">
-    <div class="container header-container">
-      <a href="#home" class="logo">
-        <div class="logo-icon">Y</div>
-        <span>Shamrat</span>
-      </a>
-
-      <!-- Navigation Links -->
-      <nav class="nav">
-        <ul class="nav-links" id="nav-links-list">
-          <!-- Dynamically Rendered -->
-        </ul>
-      </nav>
-
-      <!-- Action Controls -->
-      <div class="nav-controls">
-        <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle light/dark theme">
-          <!-- Dynamically populated SVG -->
-        </button>
-        <button class="mobile-nav-btn" id="mobile-nav-toggle" aria-label="Toggle mobile menu">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
+    <div class="container header-row">
+      <a href="#home" class="logo">Yasin Shamrat</a>
+      <nav class="nav" id="site-nav" aria-label="Main"></nav>
+      <div class="header-controls">
+        <button class="icon-btn" id="theme-toggle-btn" type="button" aria-label="Switch theme"></button>
+        <button class="icon-btn menu-btn" id="mobile-nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"></button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Landing Section -->
-  <section id="home" class="hero">
-    <!-- Dynamically Rendered -->
-  </section>
+  <main id="main">
+    <section id="home" class="hero"></section>
+    <section id="about" class="section"></section>
+    <section id="experience" class="section"></section>
+    <section id="projects" class="section"></section>
+    <section id="education" class="section"></section>
+    <section id="contact" class="section"></section>
+  </main>
 
-  <!-- About & Skills Section -->
-  <section id="about" class="section">
-    <!-- Dynamically Rendered -->
-  </section>
+  <footer id="footer" class="footer"></footer>
 
-  <!-- Experience Section -->
-  <section id="experience" class="section">
-    <!-- Dynamically Rendered -->
-  </section>
+  <dialog class="modal" id="project-modal" aria-labelledby="modal-title"></dialog>
 
-  <!-- Projects Section -->
-  <section id="projects" class="section">
-    <!-- Dynamically Rendered -->
-  </section>
+  <noscript>
+    <p class="container">This site needs JavaScript. You can still <a href="mailto:yshamrat@gmail.com">email me</a> or <a href="resume_yasin_shamrat.pdf">download my CV</a>.</p>
+  </noscript>
 
-  <!-- Education Section -->
-  <section id="education" class="section">
-    <!-- Dynamically Rendered -->
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="section">
-    <!-- Dynamically Rendered -->
-  </section>
-
-  <!-- Footer -->
-  <footer id="footer" class="footer">
-    <!-- Dynamically Rendered -->
-  </footer>
-
-  <!-- Dynamic Detail Overlay Modal -->
-  <div class="modal-overlay" id="project-modal">
-    <div class="modal-container">
-      <div class="modal-header">
-        <h3 class="modal-title" id="modal-title-text">Project Details</h3>
-        <button class="modal-close-btn" aria-label="Close details">
-          <svg viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-        </button>
-      </div>
-      <div class="modal-content" id="modal-dynamic-content">
-        <!-- Rendered dynamically from project dataset -->
-      </div>
-    </div>
-  </div>
-
-  <!-- Core Javascript Module Engine -->
   <script src="portfolio.js"></script>
-  <script defer src="js/app.js"></script>
-
+  <script src="js/app.js"></script>
 </body>
 </html>
